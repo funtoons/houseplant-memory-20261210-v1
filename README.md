@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![make.fun rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/funtoons/houseplant-memory-20261210-v1/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![make.fun reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/funtoons/houseplant-memory-20261210-v1/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+
 # The Houseplant's Long Memory
 
 A one-line entry for the make.fun competition
